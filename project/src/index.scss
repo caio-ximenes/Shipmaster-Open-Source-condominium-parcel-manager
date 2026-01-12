@@ -1,0 +1,13 @@
+// Aqui ficarão as configs globais do projeto
+
+// importação defontes, setups de estilo, resets, etc.
+
+
+// Expande as variáveis para uso global do projeto
+@forward './variables.scss';
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box
+}
