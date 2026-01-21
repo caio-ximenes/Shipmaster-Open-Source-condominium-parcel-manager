@@ -1,6 +1,6 @@
 # Shipmaster
 
-O **Shipmaster** é um gerenciador de encomendas para administração de condomínios que visa simplicidade e robustez. Por se tratar de um programa *open-source*, a integração a recursos de servidores e armazenamento de dados é feita através de **acoplamento por funcionalidades**: a função só é habilitada se o ambiente contiver as variáveis necessárias.
+O **Shipmaster** é um gerenciador de encomendas para administração de condomínios que visa simplicidade e robustez. Por se tratar de um programa *open-source*, a integração a recursos de servidores e armazenamento de dados é feita através de **modularidade baseada em funcionalidades**: a função só é habilitada se o ambiente contiver as variáveis necessárias.
 
 ---
 
